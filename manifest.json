@@ -1,0 +1,15 @@
+{
+  "name": "Vòng Quay Lâm Sàng",
+  "short_name": "Vòng Quay Lâm Sàng",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6200EA",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/258/258392.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
